@@ -143,3 +143,21 @@ release-builds/
 telvault.sqlite
 telvault.sqlite-wal
 telvault.sqlite-shm
+
+# Added before archive push
+.env.*.local
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+.dart_tool/
+.next/
+.venv/
+venv/
+target/
+__pycache__/
+*.zip
+*.apk
+*.aab
+*.exe
